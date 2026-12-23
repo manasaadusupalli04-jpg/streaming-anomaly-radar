@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/streaming_anomaly_radar.egg-info/PKG-INFO
+src/streaming_anomaly_radar.egg-info/SOURCES.txt
+src/streaming_anomaly_radar.egg-info/dependency_links.txt
+src/streaming_anomaly_radar.egg-info/requires.txt
+src/streaming_anomaly_radar.egg-info/top_level.txt

@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: streaming-anomaly-radar
+Version: 0.1.0
+Summary: Real-time streaming crypto trade ingestion, rolling window feature engineering, ML anomaly detection, and live radar dashboard.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: duckdb>=1.1.0
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: numpy>=2.0.0
+Requires-Dist: scikit-learn>=1.5.0
+Requires-Dist: uvicorn>=0.30.0
+Requires-Dist: websockets>=13.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.2.0; extra == "dev"
+Requires-Dist: ruff>=0.5.0; extra == "dev"
+
+# Real-Time Streaming Anomaly Radar
+
+An end-to-end **Streaming Data Engineering + AI** pipeline that ingests live cryptocurrency market trades over WebSockets, computes rolling time-window features, detects price/volume anomalies using Machine Learning (`IsolationForest` + Z-score), persists events to **DuckDB**, and streams alerts to a live radar dashboard.
